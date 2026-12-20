@@ -1,0 +1,10 @@
+{
+  "studio_dir": "",
+  "quota_log_dir": "~/.desktop-ds/quota-log",
+  "remote_host": "",
+  "remote_script": "%USERPROFILE%\\.t3\\ds-desktop\\win_bridge.mjs",
+  "remote_breaker_sec": 15,
+  "provider_id": "pi_desktop_ds_relay",
+  "display_name": "Desktop DS Relay",
+  "stale_pressed_hours": 2.0
+}

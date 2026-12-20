@@ -1,0 +1,16 @@
+[project]
+name = "desktop-ai-relay"
+version = "0.1.0"
+description = "Local multi-client desktop AI orchestrator with exclusive locking, circuit breaking, and scoped atomic patching."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["websocket-client>=1.8,<2"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]

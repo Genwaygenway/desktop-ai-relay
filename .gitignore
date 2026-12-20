@@ -1,0 +1,17 @@
+# Local runtime state & private config
+config.json
+state/
+*.sock
+/USAGE.md
+
+# Compiled Swift binaries
+/bridge
+/audit
+/controls
+
+# Python & caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
